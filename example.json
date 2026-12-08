@@ -1,0 +1,14 @@
+[
+  {
+    "sku": "A",
+    "on_hand": 4,
+    "reorder_at": 5,
+    "target": 20
+  },
+  {
+    "sku": "B",
+    "on_hand": 30,
+    "reorder_at": 5,
+    "target": 20
+  }
+]
